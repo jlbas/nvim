@@ -11,7 +11,6 @@ require('kanso').setup({
 vim.cmd.colorscheme('kanso')
 
 require('auto-dark-mode').setup({
-  update_interval = 3000,
   set_dark_mode = function()
     vim.api.nvim_set_option_value("background", "dark", {})
     vim.cmd.colorscheme("kanso-zen")
