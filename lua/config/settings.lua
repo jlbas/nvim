@@ -32,6 +32,20 @@ vim.o.winborder = 'none'
 vim.o.guicursor = 'n-v-c-sm:block,i-ci-ve-t:ver25,r-cr-o:hor20,a:blinkon0'
 -- vim.opt.fillchars:append({ diff = ' ' })
 
+-- GUI -------------------------------------------------------------------------
+if vim.g.neovide then
+  vim.o.guifont = "Iosevka Nerd Font:h11"
+  vim.g.neovide_scale_factor = 1.0
+
+  local function change_scale_factor(delta)
+    vim.g.neovide_scale_factor = vim.g.neovide_scale_factor * delta
+  end
+
+  vim.keymap.set("n", "<C-=>", function() change_scale_factor(1.1) end)
+  vim.keymap.set("n", "<C-->", function() change_scale_factor(1 / 1.1) end)
+  vim.keymap.set("n", "<C-0>", function() vim.g.neovide_scale_factor = 1.0 end)
+end
+
 -- Editing ---------------------------------------------------------------------
 vim.g.editorconfig = false
 vim.o.cindent = true

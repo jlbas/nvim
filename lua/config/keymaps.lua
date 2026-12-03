@@ -11,7 +11,7 @@ keymap('n', '<leader>U', vim.pack.update, 'Update packages')
 
 -- System clipboard ------------------------------------------------------------
 keymap({'n', 'x'}, '<leader>cy', '"+y', 'Copy to system clipboard')
-if os.getenv("TERM") == "foot" then
+if os.getenv("TERM") == "foot" or vim.g.neovide then
   keymap({'n', 'x'}, '<leader>cp', '"+p', 'Paste from system clipboard')
 end
 
