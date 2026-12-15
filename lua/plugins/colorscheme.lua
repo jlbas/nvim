@@ -36,14 +36,10 @@ vim.api.nvim_create_autocmd('OptionSet', {
 vim.cmd.colorscheme('modus') -- or 'kanso'
 
 local function query_terminal_bg()
-  local query = '\027]11;?\007'
-  if vim.env.TMUX then
-    query = '\027Ptmux;\027' .. query .. '\027\\' .. query
-  end
   if vim.api.nvim_ui_send then
-    vim.api.nvim_ui_send(query)
+    vim.api.nvim_ui_send('\027]11;?\007')
   else
-    io.stdout:write(query)
+    io.stdout:write('\027]11;?\007')
   end
 end
 
