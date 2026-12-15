@@ -33,7 +33,7 @@ vim.api.nvim_create_autocmd('OptionSet', {
   end,
 })
 
-vim.cmd.colorscheme('kanso') -- or 'modus'
+vim.cmd.colorscheme('modus') -- or 'kanso'
 
 local function query_terminal_bg()
   if vim.api.nvim_ui_send then
