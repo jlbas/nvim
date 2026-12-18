@@ -47,7 +47,6 @@ if vim.g.neovide then
 end
 
 -- Editing ---------------------------------------------------------------------
-vim.g.editorconfig = false
 vim.o.cindent = true
 vim.o.completeopt = 'menuone,noinsert,noselect'
 vim.o.expandtab = true
