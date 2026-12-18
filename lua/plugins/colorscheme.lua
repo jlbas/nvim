@@ -33,7 +33,7 @@ vim.api.nvim_create_autocmd('OptionSet', {
   end,
 })
 
-vim.cmd.colorscheme('modus') -- or 'kanso'
+vim.cmd.colorscheme('kanso')
 
 local function query_terminal_bg()
   local query = '\027]11;?\007'
